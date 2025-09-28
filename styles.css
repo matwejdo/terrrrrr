@@ -107,16 +107,17 @@ body{
   transform: translateY(-2px) scale(1.03);
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
 }
-/* Початковий стан: прозорість 0 */
+/* Анімація плавної появи */
 body.fade-in {
   opacity: 0;
-  animation: fadeInAnimation 1s ease-in forwards;
+  animation: fadeIn 1s ease-in-out forwards;
 }
 
-/* Анімація появи */
-@keyframes fadeInAnimation {
+@keyframes fadeIn {
   to {
     opacity: 1;
   }
 }
+
+
 
